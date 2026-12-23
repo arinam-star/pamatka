@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Памятка 10–3–2–1 и календарь сна</title>
+  <title>Памятка о гигиене сна и календарь сна</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <header class="hero">
       <span class="badge">Проект по биологии · АНО ПОО ММКЦТ «Академия ТОП»</span>
-      <h1>Правило сна 10–3–2–1</h1>
+      <h1>Памятка о гигиене сна и календарь сна</h1>
       <p class="subtitle">
         Интерактивная памятка и календарь сна для студентов: отмечай вечерние шаги и
-        часы сна по дням, чтобы следить за средним режимом.
+        часы сна по дням, чтобы следить за режимом.
       </p>
 
       <div class="progress-card" aria-live="polite">
@@ -35,7 +35,7 @@
         <div class="calendar-top">
           <div>
             <h2>Календарь сна</h2>
-            <p class="calendar-hint">Нажми на прошедший или сегодняшний день и укажи часы сна</p>
+            <p class="calendar-hint">Нажми на число и укажи часы сна</p>
           </div>
           <div class="month-nav">
             <button type="button" class="nav-btn" id="prev-month" aria-label="Предыдущий месяц">‹</button>
@@ -62,16 +62,16 @@
           </div>
 
           <div class="quick-hours" role="group" aria-label="Быстрый выбор часов сна">
-            <button type="button" class="hour-chip" data-hours="4.5">4,5 ч</button>
-            <button type="button" class="hour-chip" data-hours="5.5">5,5 ч</button>
-            <button type="button" class="hour-chip" data-hours="6.5">6,5 ч</button>
-            <button type="button" class="hour-chip" data-hours="7.5">7,5 ч</button>
-            <button type="button" class="hour-chip" data-hours="8.5">8,5 ч</button>
+            <button type="button" class="hour-chip" data-hours="4.5">4 ч</button>
+            <button type="button" class="hour-chip" data-hours="5.5">5 ч</button>
+            <button type="button" class="hour-chip" data-hours="6.5">6 ч</button>
+            <button type="button" class="hour-chip" data-hours="7.5">7 ч</button>
+            <button type="button" class="hour-chip" data-hours="8.5">8 ч</button>
           </div>
 
           <form class="hours-form" id="hours-form">
             <label for="hours-input">Или введи точно (ч):</label>
-            <input id="hours-input" type="number" min="0" max="16" step="0.5" placeholder="7.5">
+            <input id="hours-input" type="number" min="0" max="16" step="0.5" placeholder="7">
             <button type="submit" class="toggle-btn">Сохранить</button>
           </form>
         </div>
@@ -175,7 +175,6 @@
 
     <footer class="site-footer">
       <p>Автор проекта: Мозуль Арина, группа РПО26 · Руководитель: Буслаева Ирина Эдуардовна · г. Владимир, 2026</p>
-      <p class="disclaimer">This is for informational purposes only. For medical advice or diagnosis, consult a professional. AI responses may include mistakes.</p>
     </footer>
   </div>
 
